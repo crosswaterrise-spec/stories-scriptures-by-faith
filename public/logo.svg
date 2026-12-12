@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Stories &amp; Scripture brand mark: open book, series red on app black -->
+  <rect width="64" height="64" rx="14" fill="#0a0a0f"/>
+  <path d="M32 20.5c-4.8-3-11-3.9-17.5-2.8v26.6c6.5-1.1 12.7-.2 17.5 2.8 4.8-3 11-3.9 17.5-2.8V17.7c-6.5-1.1-12.7-.2-17.5 2.8z"
+        fill="none" stroke="#e50914" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M32 20.5V47" stroke="#e50914" stroke-width="4" stroke-linecap="round"/>
+  <path d="M20.5 24.5h6M20.5 29h6M37.5 24.5h6M37.5 29h6"
+        stroke="#e50914" stroke-width="2.6" stroke-linecap="round" opacity="0.55"/>
+</svg>

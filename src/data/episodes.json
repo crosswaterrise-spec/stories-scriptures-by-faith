@@ -1,0 +1,4410 @@
+{
+ "brand": "Stories & Scripture",
+ "series": "By Faith",
+ "seasons": [
+  {
+   "n": 1,
+   "name": "Origins",
+   "tagline": "Where faith began — Abel, Enoch & Noah",
+   "desc": "Three lives that walked with God before the Flood. Sacrifice, companionship, and an ark of obedience."
+  },
+  {
+   "n": 2,
+   "name": "The Covenant",
+   "tagline": "Abraham & Isaac — the promise takes root",
+   "desc": "Called out of everything familiar, Abraham stakes everything on God's word — and the covenant passes to Isaac."
+  },
+  {
+   "n": 3,
+   "name": "The Promise",
+   "tagline": "Jacob's saga — from trickster to Israel",
+   "desc": "A special love story, seven years of labor, a midnight wrestling match — and a nation born from one man's fight of faith."
+  }
+ ],
+ "episodes": [
+  {
+   "id": "e01-abel",
+   "season": 1,
+   "episode": 1,
+   "title": "Abel",
+   "arc": "Origins",
+   "special": false,
+   "verse": "Hebrews 11:4",
+   "ref": "Genesis 4",
+   "synopsis": "Two brothers bring their offerings to God — but only Abel's is accepted. A look at why the sacrifice of faith still speaks, even though Abel is dead.",
+   "cover": "/images/covers/e01-abel.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ABEL",
+       "big": true,
+       "b": false,
+       "sz": 130,
+       "q": false
+      },
+      {
+       "t": "By faith Abel offered unto God a more excellent sacrifice than Cain, by which he obtained witness that he was righteous, God testifying of his gifts: and by it he being dead yet speaketh.",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false
+      },
+      {
+       "t": "Hebrews 11:4",
+       "big": false,
+       "b": false,
+       "sz": 12,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Abel"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Gen 4: 1-3",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And Adam knew Eve his wife; and she conceived, and bare Cain, and said, I have gotten a man from the LORD.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And she again bare his brother Abel. And Abel was a keeper of sheep, but Cain was a tiller of the ground.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And in process of time it came to pass, that Cain brought of the fruit of the ground an offering unto the LORD.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY I",
+     "art": "/images/art/e01-abel/s02.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Gen 4: 4-7",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And Abel, he also brought of the firstlings of his flock and of the fat thereof. And the LORD had respect unto Abel and to his offering:",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "But unto Cain and to his offering he had not respect. And Cain was very wroth, and his countenance fell.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II",
+     "art": "/images/art/e01-abel/s03.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Gen 4: 4-7",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And the LORD said unto Cain, Why art thou wroth? and why is thy countenance fallen?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      },
+      {
+       "t": "If thou doest well, shalt thou not be accepted? and if thou doest not well, sin lieth at the door. And unto thee shall be his desire, and thou shalt rule over him.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY III",
+     "art": "/images/art/e01-abel/s04.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "... But Cain, disregarding the Lord's direct and explicit command, presented only an offering of fruit. There was no token from heaven to show that it was accepted. Abel pleaded with his brother to approach God in the divinely prescribed way, but his entreaties only made Cain the more determined to follow his own will. As the eldest, he felt above being admonished by his brother, and despised his counsel.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "pp": {
+        "refs": [
+         "71.3"
+        ],
+        "ch": 5,
+        "chTitle": "Cain and Abel Tested"
+       }
+      }
+     ],
+     "label": "BACKSTORY IV"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "COMPARE",
+       "big": true,
+       "b": false,
+       "sz": 68,
+       "q": false
+      },
+      {
+       "t": "Why do you think Abel made an offering?",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": true
+      },
+      {
+       "t": "Why do you think Cain made an offering?",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": true
+      }
+     ],
+     "label": "Discussion I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "His (Cain) gift expressed no penitence for sin. He felt, as many now feel, that it would be an acknowledgment of weakness to follow the exact plan marked out by God, of trusting his salvation wholly to the atonement of the promised Saviour. He chose the course of self-dependence. He would come in his own merits. He would not bring the lamb, and mingle its blood with his offering, but would present his fruits, the products of his labor.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false,
+       "pp": {
+        "refs": [
+         "72.1"
+        ],
+        "ch": 5,
+        "chTitle": "Cain and Abel Tested"
+       }
+      }
+     ],
+     "label": "BACKSTORY V",
+     "art": "/images/art/e01-abel/s07.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "SITUATION II",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      },
+      {
+       "t": "Why do you think Cain was very “wroth” or angry at what happened?",
+       "big": true,
+       "b": false,
+       "sz": 57,
+       "q": true
+      }
+     ],
+     "label": "DISCUSSION II"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Abel’s life of obedience and unswerving faith was to Cain a perpetual reproof.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "74.2"
+        ],
+        "ch": 5,
+        "chTitle": "Cain and Abel Tested"
+       }
+      },
+      {
+       "t": "Is it possible for us to be making \"sacrifices\" that are not actually what God wants from us?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      },
+      {
+       "t": "What can we learn from Abel's sacrifice?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      }
+     ],
+     "label": "REFLECTION"
+    }
+   ]
+  },
+  {
+   "id": "e02-enoch",
+   "season": 1,
+   "episode": 2,
+   "title": "Enoch",
+   "arc": "Origins",
+   "special": false,
+   "verse": "Hebrews 11:5-6",
+   "ref": "Genesis 5",
+   "synopsis": "In the corrupt world before the Flood, Enoch walked with God for three hundred years — and was taken up without seeing death. What does it mean to walk with God today?",
+   "cover": "/images/covers/e02-enoch.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ENOCH was translated that he should not see death...",
+       "big": true,
+       "b": false,
+       "sz": 110,
+       "q": false
+      },
+      {
+       "t": "Hebrews 11: 5, 6",
+       "big": false,
+       "b": false,
+       "sz": 52,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Enoch"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "THE OLDEST MAN ALIVE",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      },
+      {
+       "t": "Adam > 930",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Seth > 912",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Enos > 905",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Cainan > 910",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Mahaleel > 895",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Jared > 962",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Enoch > 365+",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Methuselah > 969",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Lamech > 777",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Noah > 950",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Backstory I",
+       "big": false,
+       "b": false,
+       "sz": 51,
+       "q": false
+      },
+      {
+       "t": "WHO IS ENOCH?",
+       "big": false,
+       "b": false,
+       "sz": 34,
+       "q": true
+      },
+      {
+       "t": "Gen 5:21-23",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And Enoch lived sixty and five years, and begat Methuselah: And Enoch walked with God after he begat Methuselah three hundred years, and begat sons and daughters: And all the days of Enoch were three hundred sixty and five years:",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "From the lips of Adam he had learned the dark story of the",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "pp": {
+        "refs": [
+         "84.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "Fall, and the cheering one of God's grace as seen in the promise; and he relied upon the Redeemer to come. But after the birth of his first son, Enoch reached a higher experience; he was drawn into a closer relationship with God. He realized more fully his own obligations and responsibility as a son of God. And as he saw the child's love for its father, its simple trust in his protection;",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "pp": {
+        "refs": [
+         "84.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "as he felt the deep, yearning tenderness of his own heart for that first-born son, he learned a precious lesson of the wonderful love of God to men in the gift of",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "pp": {
+        "refs": [
+         "84.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "His Son, and the confidence which the children of God may repose in their heavenly Father.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "pp": {
+        "refs": [
+         "84.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "INSTRUCTION",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      },
+      {
+       "t": "Backstory 2",
+       "big": false,
+       "b": false,
+       "sz": 51,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "In the midst of a life of active labor, Enoch steadfastly maintained his communion with God. The greater and more pressing his labors, the more constant and earnest were his prayers. He continued to exclude himself, at certain periods, from all society. After remaining for a time among the people, laboring to benefit them by instruction and example, he would withdraw, to spend a season in solitude, hungering and thirsting for that divine knowledge which God alone can impart. Communing thus with God, Enoch came more and more to reflect the divine image. His face was radiant with a holy light, even the light that shineth in the face of Jesus. As he came forth from these divine communings, even the ungodly beheld with awe the impress of heaven upon his countenance.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false,
+       "pp": {
+        "refs": [
+         "86.4"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "EVERYDAY LIFE",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      },
+      {
+       "t": "Backstory 3",
+       "big": false,
+       "b": false,
+       "sz": 51,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "The wickedness of men had reached such a height that destruction was pronounced against them. As year after year passed on, deeper and deeper grew the tide of human guilt, darker and darker gathered the clouds of divine judgment. Yet Enoch, the witness of faith, held on his way, warning, pleading, entreating, striving to turn back the tide of guilt and to stay the bolts of vengeance. Though his warnings were disregarded by a sinful, pleasure-loving people, he had the testimony that God approved, and he continued to battle faithfully against the prevailing evil, until God removed him from a world of sin to the pure joys of heaven.",
+       "big": false,
+       "b": false,
+       "sz": 38,
+       "q": false,
+       "pp": {
+        "refs": [
+         "87.1"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "Backstory 4",
+       "big": false,
+       "b": false,
+       "sz": 51,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "“Blessed are the pure in heart: for they shall see God.”",
+       "big": false,
+       "b": false,
+       "sz": 38,
+       "q": false
+      },
+      {
+       "t": "Matthew 5:8. For three hundred years Enoch had been seeking purity of soul, that he might be in harmony with Heaven. For three centuries he had walked with",
+       "big": false,
+       "b": false,
+       "sz": 38,
+       "q": false,
+       "pp": {
+        "refs": [
+         "87.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "God. Day by day he had longed for a closer union; nearer and nearer had grown the communion, until God took him to Himself. He had stood at the threshold of the eternal world, only a step between him and the land of the blest; and now the portals opened, the walk with God, so long pursued on earth, continued, and he passed through the gates of the Holy City—the first from among men to enter there.",
+       "big": false,
+       "b": false,
+       "sz": 38,
+       "q": false,
+       "pp": {
+        "refs": [
+         "87.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "Backstory 4",
+       "big": false,
+       "b": false,
+       "sz": 51,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Discussion:",
+       "big": false,
+       "b": false,
+       "sz": 52,
+       "q": false
+      },
+      {
+       "t": "1. If Enoch walked upright for 300 years in the days of Noah. How hard can it be?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      },
+      {
+       "t": "2. If everyone in the world was evil and wicked, what kept Enoch upright?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      }
+     ],
+     "art": "/images/art/e02-enoch/s07.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Day by day he had longed for a closer union; nearer and nearer had grown the communion, until God took him to himself.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "87.3"
+        ],
+        "ch": 6,
+        "chTitle": "Seth and Enoch"
+       }
+      },
+      {
+       "t": "Enoch \"walked\" with God. Think about this line and what does this mean?",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": true
+      },
+      {
+       "t": "How is your relationship with God?",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": true
+      }
+     ],
+     "label": "Reflection"
+    }
+   ]
+  },
+  {
+   "id": "e03-noah",
+   "season": 1,
+   "episode": 3,
+   "title": "Noah",
+   "arc": "Origins",
+   "special": false,
+   "verse": "Hebrews 11:7",
+   "ref": "Genesis 6-7",
+   "synopsis": "Warned of things not yet seen, Noah built the ark while the world watched and laughed — and his faith saved his household.",
+   "cover": "/images/covers/e03-noah.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "NOAH being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house...",
+       "big": true,
+       "b": false,
+       "sz": 100,
+       "q": false
+      }
+     ],
+     "label": "Noah"
+    },
+    {
+     "kind": "verse",
+     "blocks": [
+      {
+       "t": "By faith Noah, being warned of God of things not seen as yet, moved with fear, prepared an ark to the saving of his house; by the which he condemned the world, and became heir of the righteousness which is by faith.",
+       "big": false,
+       "b": false,
+       "sz": 46,
+       "q": false
+      }
+     ],
+     "label": "Hebrews 11:7"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Genesis 6: 5-8",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And God saw that the wickedness of man was great in the earth, and that every imagination of the thoughts of his heart was only evil continually.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "And it repented the Lord that he had made man on the earth, and it grieved him at his heart.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "And the Lord said, I will destroy man whom I have created from the face of the earth; both man, and beast, and the creeping thing, and the fowls of the air; for it repenteth me that I have made them.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "But Noah found grace in the eyes of the Lord.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Genesis 6: 5-8",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "The earth also was corrupt before God, and the earth was filled with violence.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "And God looked upon the earth, and, behold, it was corrupt; for all flesh had corrupted his way upon the earth.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "And God said unto Noah, The end of all flesh is come before me; for the earth is filled with violence through them; and, behold, I will destroy them with the earth.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "Make thee an ark of gopher wood; rooms shalt thou make in the ark, and shalt pitch it within and without with pitch.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 16,
+       "q": false
+      },
+      {
+       "t": "NOAH'S FAMILY",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "In Genesis 6:3 the world was so wicked that God saw that mankind was continually getting worse. However, instead of killing them all right away, He gave them 120 years to repent. In Genesis 7, we see that no one in the world has listened to God and the Lord told Noah that he and his family, including his wife, three sons and their wives, shall go into the ark. Of clean animals, 7 of them were to enter the ark and of unclean animals, a pair of male and female. After seven days, the Lord would send a rain never before seen that would flood the earth. Noah was 600 when the flood came.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "BY FAITH ABRAHAM PART II",
+       "big": false,
+       "b": false,
+       "sz": 14,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 16,
+       "q": false
+      },
+      {
+       "t": "AFTER THE FLOOD",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "In Genesis 8, the flood subsided and Noah and his family was blessed by God. After his family and all the animals in the ark went out, he offered a sacrifice to the Lord of every clean animal as a burnt offering on the alter. For the first time, we see God explicitly telling Noah that they were now to eat meat for survival in addition to only needing to eat vegatation in the Garden of Eden. The Lord also promised in Genesis 9:11, that life on earth will no longer be eliminated by a worldwide flood and that he would put a rainbow as a reminder of His covenant with Noah.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "BY FAITH ABRAHAM PART II",
+       "big": false,
+       "b": false,
+       "sz": 14,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Think about the situation of our world today. Would you consider it to be generally evil, or generally good?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Imagine living in a world where everything is just continually evil. How long do you think you would last?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Q1 Discussion",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "If God knew that the whole world was only getting more and more wicked, what do you think is a possible reason why God allowed 120 years to pass before the flood?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      }
+     ],
+     "label": "Q2 Discussion"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "The majority of the world, rejected God. Noah had to endure preaching, working and living only with his family by his side. What do you think kept Noah believing in God, even if no one believed him or supported him?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      }
+     ],
+     "label": "Q3 Discussion"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Every blow struck upon the ark was a witness to the people.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "95.1"
+        ],
+        "ch": 7,
+        "chTitle": "The Flood"
+       }
+      },
+      {
+       "t": "Where do you think your situation currently fits more in the story?",
+       "big": true,
+       "b": false,
+       "sz": 62,
+       "q": true
+      },
+      {
+       "t": "What do you think God's message would be for you today that you should really start listening to?",
+       "big": true,
+       "b": false,
+       "sz": 62,
+       "q": true
+      },
+      {
+       "t": "Share",
+       "big": true,
+       "b": false,
+       "sz": 56,
+       "q": false
+      }
+     ],
+     "label": "The people, Noah, his family members etc."
+    }
+   ]
+  },
+  {
+   "id": "e04-abraham-1",
+   "season": 2,
+   "episode": 1,
+   "title": "Abraham I",
+   "arc": "The Covenant",
+   "special": false,
+   "verse": "Hebrews 11:8-10",
+   "ref": "Genesis 12",
+   "synopsis": "Called to leave everything familiar for a land he had never seen, Abraham obeys — not knowing where he is going.",
+   "cover": "/images/covers/e04-abraham-1.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ABRAHAM",
+       "big": true,
+       "b": false,
+       "sz": 86,
+       "q": false
+      },
+      {
+       "t": "Abraham obeyed when he was called to go out to the place which he would receive as an inheritance.",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      },
+      {
+       "t": "Hebrews 11: 8-10",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Abraham I",
+     "art": "/images/art/e04-abraham-1/s01.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "ABRAHAM",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "By faith Abraham obeyed when he was called to go out to the place which he would receive as an inheritance. And he went out, not knowing where he was going.",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "By faith he dwelt in the land of promise as in a foreign country, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise;",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "for he waited for the city which has foundations, whose builder and maker is God.",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "HEBREWS 11:8-10",
+       "big": false,
+       "b": false,
+       "sz": 21,
+       "q": false,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 21,
+       "q": false
+      },
+      {
+       "t": "Gen 12:1 Now the LORD had said unto Abram, Get thee out of thy country, and from thy kindred, and from thy father's house, unto a land that I will shew thee:",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false
+      },
+      {
+       "t": "Gen 12:2 And I will make of thee a great nation, and I will bless thee, and make thy name great; and thou shalt be a blessing:",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false
+      },
+      {
+       "t": "Gen 12:3 And I will bless them that bless thee, and curse him that curseth thee: and in thee shall all families of the earth be blessed.",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false
+      }
+     ],
+     "label": "BY FAITH, ABRAHAM"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "WHY LEAVE?",
+       "big": true,
+       "b": false,
+       "sz": 56,
+       "q": true
+      },
+      {
+       "t": "After the dispersion from Babel idolatry again became well-nigh universal, and the Lord finally left the hardened transgressors to follow their evil ways, while He chose Abraham, of the line of Shem, and made him the keeper of His law for future generations. Abraham had grown up in the midst of superstition and heathenism.",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false,
+       "pp": {
+        "refs": [
+         "125.1"
+        ],
+        "ch": 11,
+        "chTitle": "The Call of Abraham"
+       }
+      },
+      {
+       "t": "Even his father's household, by whom the knowledge of God had been preserved, were yielding to the seductive influences surrounding them, and they “served other gods” than Jehovah.",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false,
+       "pp": {
+        "refs": [
+         "125.1"
+        ],
+        "ch": 11,
+        "chTitle": "The Call of Abraham"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Why did God call Abraham out of his country?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Q1 Discussion",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "When God called Abraham to leave his family behind and start living in tents from place to place, can you still call him blessed?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      }
+     ],
+     "label": "Q2 Discussion"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "RPA SUMMER 2020",
+       "big": false,
+       "b": false,
+       "sz": 14,
+       "q": false
+      },
+      {
+       "t": "Can stability and prosperity not be a blessing?",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": true
+      }
+     ],
+     "label": "Reflection",
+     "art": "/images/art/e04-abraham-1/s06.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "God leads his children by a way that they know not, but he does not forget or cast off those who put their trust in him.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "129.2"
+        ],
+        "ch": 11,
+        "chTitle": "The Call of Abraham"
+       }
+      },
+      {
+       "t": "How do you know if you are blessed?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      }
+     ],
+     "label": "Share"
+    }
+   ]
+  },
+  {
+   "id": "e05-abraham-2",
+   "season": 2,
+   "episode": 2,
+   "title": "Abraham II",
+   "arc": "The Covenant",
+   "special": false,
+   "verse": "Hebrews 11:17-19",
+   "ref": "Genesis 15-16",
+   "synopsis": "God promises Abram an heir, but waiting is hard. Sarai takes matters into her own hands through Hagar — and Ishmael is born.",
+   "cover": "/images/covers/e05-abraham-2.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ABRAHAM PART II",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "Hebrews 11:17",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Abraham II"
+    },
+    {
+     "kind": "verse",
+     "blocks": [
+      {
+       "t": "By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son,",
+       "big": false,
+       "b": false,
+       "sz": 53,
+       "q": false
+      }
+     ],
+     "label": "Hebrews 11:17"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Genesis 15:1",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "After these things the word of the Lord came to Abram in a vision, saying, “Do not be afraid, Abram. I am your shield, [a]your exceedingly great reward.”",
+       "big": false,
+       "b": false,
+       "sz": 23,
+       "q": false
+      },
+      {
+       "t": "Genesis 15:2-3",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "But Abram said, “Lord God, what will You give me, seeing I [b]go childless, and the heir of my house is Eliezer of Damascus?” 3 Then Abram said, “Look, You have given me no offspring; indeed one[c] born in my house is my heir!”",
+       "big": false,
+       "b": false,
+       "sz": 23,
+       "q": false
+      },
+      {
+       "t": "Genesis 15:4-6",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And behold, the word of the Lord came to him, saying, “This one shall not be your heir, but one who will come from your own body shall be your heir.” 5 Then He brought him outside and said, “Look now toward heaven, and count the stars if you are able to number them.” And He said to him, “So shall your descendants be.” And he believed in the Lord, and He accounted it to him for righteousness.",
+       "big": false,
+       "b": false,
+       "sz": 23,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Genesis 16:1,2",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "Now Sarai, Abram’s wife, had borne him no children. And she had an Egyptian maidservant whose name was Hagar. 2 So Sarai said to Abram, “See now, the Lord has restrained me from bearing children. Please, go in to my maid; perhaps I shall [a]obtain children by her.” And Abram heeded the voice of Sarai.",
+       "big": false,
+       "b": false,
+       "sz": 23,
+       "q": false
+      },
+      {
+       "t": "Genesis 17:15-17",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "Then God said to Abraham, “As for Sarai your wife, you shall not call her name Sarai, but [g]Sarah shall be her name. 16 And I will bless her and also give you a son by her; then I will bless her, and she shall be a mother of nations; kings of peoples shall be from her.”",
+       "big": false,
+       "b": false,
+       "sz": 23,
+       "q": false
+      },
+      {
+       "t": "17 Then Abraham fell on his face and laughed, and said in his heart, “Shall a child be born to a man who is one hundred years old? And shall Sarah, who is ninety years old, bear a child?” 18 And Abraham said to God, “Oh, that Ishmael might live before You!",
+       "big": false,
+       "b": false,
+       "sz": 13,
+       "q": false
+      },
+      {
+       "t": "Genesis 17:19",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "Then God said: “No, Sarah your wife shall bear you a son, and you shall call his name Isaac; I will establish My covenant with him for an everlasting covenant, and with his descendants after him.",
+       "big": false,
+       "b": false,
+       "sz": 23,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 16,
+       "q": false
+      },
+      {
+       "t": "ABRAHAM'S HEIR",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "Abraham had accepted without question the promise of a son, but he did not wait for God to fulfill His word in His own time and way. A delay was permitted, to test his faith in the power of God; but he failed to endure the trial.",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false,
+       "pp": {
+        "refs": [
+         "145.2"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "Thinking it impossible that a child should be given her in her old age, Sarah suggested, as a plan by which the divine purpose might be fulfilled, that one of her handmaidens should be taken by Abraham as a secondary wife.",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false,
+       "pp": {
+        "refs": [
+         "145.2"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "Polygamy had become so widespread that it had ceased to be regarded as a sin, but it was no less a violation of the law of God, and was fatal to the sacredness and peace of the family relation. Abraham's marriage with Hagar resulted in evil, not only to his own household, but to future generations.",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false,
+       "pp": {
+        "refs": [
+         "145.2"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "BY FAITH ABRAHAM PART II",
+       "big": false,
+       "b": false,
+       "sz": 14,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "IF ABRAHAM BELIEVED IN GOD'S PROMISE, THEN WHY DID HE DECIDE TO FOLLOW SARAH'S ADVICE TO HAVE ISHMAEL?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Q1 Discussion",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "IF GOD PROMISED ISAAC, THEN WHY DID GOD DELAY UNTIL ISHMAEL WAS 13 YEARS OLD?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      }
+     ],
+     "label": "Q2 Discussion"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Abraham had accepted without question the promise of a son, but he did not wait for God to fulfill his word in his own time and way.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "145.2"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "What does this story teach you about faith and prayer?",
+       "big": true,
+       "b": false,
+       "sz": 62,
+       "q": true
+      }
+     ],
+     "label": "Share"
+    }
+   ]
+  },
+  {
+   "id": "e06-abraham-3",
+   "season": 2,
+   "episode": 3,
+   "title": "Abraham III",
+   "arc": "The Covenant",
+   "special": false,
+   "verse": "Hebrews 11:17-19",
+   "ref": "Genesis 17-21",
+   "synopsis": "The promised son finally arrives: Isaac — 'laughter.' God keeps His word at the set time, even when it seems impossible.",
+   "cover": "/images/covers/e06-abraham-3.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ABRAHAM 3",
+       "big": true,
+       "b": false,
+       "sz": 86,
+       "q": false
+      },
+      {
+       "t": "When tried, offered Isaac...",
+       "big": false,
+       "b": false,
+       "sz": 45,
+       "q": false
+      }
+     ],
+     "label": "Abraham III",
+     "art": "/images/art/e06-abraham-3/s01.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "ABRAHAM",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "By faith Abraham obeyed when he was called to go out to the place which he would receive as an inheritance. And he went out, not knowing where he was going.",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "By faith he dwelt in the land of promise as in a foreign country, dwelling in tents with Isaac and Jacob, the heirs with him of the same promise;",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "for he waited for the city which has foundations, whose builder and maker is God.",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "HEBREWS 11:8-10",
+       "big": false,
+       "b": false,
+       "sz": 21,
+       "q": false,
+       "ref": true
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 21,
+       "q": false
+      },
+      {
+       "t": "Then Abraham fell on his face and laughed, and said in his heart, “Shall a child be born to a man who is one hundred years old? And shall Sarah, who is ninety years old, bear a child?”",
+       "big": false,
+       "b": false,
+       "sz": 27,
+       "q": true
+      },
+      {
+       "t": "And Abraham said to God, “Oh, that Ishmael might live before You!”",
+       "big": false,
+       "b": false,
+       "sz": 12,
+       "q": false
+      },
+      {
+       "t": "Then God said: “No, Sarah your wife shall bear you a son, and you shall call his name Isaac; I will establish My covenant with him for an everlasting covenant, and with his descendants after him.",
+       "big": false,
+       "b": false,
+       "sz": 12,
+       "q": false
+      },
+      {
+       "t": "Genesis 17:17-19",
+       "big": false,
+       "b": false,
+       "sz": 27,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "BY FAITH, ABRAHAM"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 21,
+       "q": false
+      },
+      {
+       "t": "For Sarah conceived and bore Abraham a son in his old age, at the set time of which God had spoken to him. 3 And Abraham called the name of his son who was born to him—whom Sarah bore to him—Isaac.[a]",
+       "big": false,
+       "b": false,
+       "sz": 27,
+       "q": false
+      },
+      {
+       "t": "Then Abraham circumcised his son Isaac when he was eight days old, as God had commanded him. 5 Now Abraham was one hundred years old when his son Isaac was born to him.",
+       "big": false,
+       "b": false,
+       "sz": 12,
+       "q": false
+      },
+      {
+       "t": "Genesis 21:2-5",
+       "big": false,
+       "b": false,
+       "sz": 27,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "BY FAITH, ABRAHAM"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "THE WHAT?",
+       "big": true,
+       "b": false,
+       "sz": 56,
+       "q": true
+      },
+      {
+       "t": "Now it came to pass after these things that God tested Abraham, and said to him, “Abraham!”",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      },
+      {
+       "t": "And he said, “Here I am.”",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      },
+      {
+       "t": "Then He said, “Take now your son, your only son Isaac, whom you love, and go to the land of Moriah, and offer him there as a burnt offering on one of the mountains of which I shall tell you.”",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      },
+      {
+       "t": "So Abraham rose early in the morning and saddled his donkey, and took two of his young men with him, and Isaac his son; and he split the wood for the burnt offering, and arose and went to the place of which God had told him. Then on the third day Abraham lifted his eyes and saw the place afar off. Genesis 21 :1-4",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "What do you think was going on in the mind of Abraham for the three days journey while God was silent?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Q1 Discussion",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "Why do you think God asked Abraham to sacrifice Isaac if he was the son of promise ?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      }
+     ],
+     "label": "Q2 Discussion"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "The birth of Isaac, bringing, after a lifelong waiting, the fulfillment of their dearest hopes, filled the tents of Abraham and Sarah with gladness.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "146.2"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "Do you think you will have to make sacrifices in following Christ?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      }
+     ],
+     "label": "Share"
+    }
+   ]
+  },
+  {
+   "id": "e07-abraham-4",
+   "season": 2,
+   "episode": 4,
+   "title": "Abraham IV",
+   "arc": "The Covenant",
+   "special": false,
+   "verse": "Hebrews 11:17-19",
+   "ref": "Genesis 22",
+   "synopsis": "The ultimate test: Abraham offers up Isaac, the son of promise — trusting that God could raise him even from the dead.",
+   "cover": "/images/covers/e07-abraham-4.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ABRAHAM IV",
+       "big": true,
+       "b": false,
+       "sz": 77,
+       "q": false
+      },
+      {
+       "t": "...and he that had received the promises offered up his only begotten son.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      }
+     ],
+     "label": "Abraham IV"
+    },
+    {
+     "kind": "verse",
+     "blocks": [
+      {
+       "t": "By faith Abraham, when he was tried, offered up Isaac: and he that had received the promises offered up his only begotten son,",
+       "big": false,
+       "b": false,
+       "sz": 53,
+       "q": false
+      }
+     ],
+     "label": "Hebrews 11:17"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Genesis 22: 7-8",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "So Abraham took the wood of the burnt offering and laid it on Isaac his son; and he took the fire in his hand, and a knife, and the two of them went together. 7 But Isaac spoke to Abraham his father and said, “My father!”",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "And he said, “Here I am, my son.”",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "Then he said, “Look, the fire and the wood, but where is the [b]lamb for a burnt offering?”",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": true
+      },
+      {
+       "t": "8 And Abraham said, “My son, God will provide for Himself the lamb for a burnt offering.” So the two of them went together.",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "Genesis 22: 9-11",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "Then they came to the place of which God had told him. And Abraham built an altar there and placed the wood in order; and he bound Isaac his son and laid him on the altar, upon the wood. 10 And Abraham stretched out his hand and took the knife to slay his son.",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "11 But the Angel of the Lord called to him from heaven and said, “Abraham, Abraham!”",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "So he said, “Here I am.”",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Genesis 22: 12",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "And He said, “Do not lay your hand on the lad, or do anything to him; for now I know that you fear God, since you have not withheld your son, your only son, from Me.”",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "Genesis 22: 13",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "Then Abraham lifted his eyes and looked, and there behind him was a ram caught in a thicket by its horns. So Abraham went and took the ram, and offered it up for a burnt offering instead of his son.",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "Genesis 22: 16-18 and said: “By Myself I have sworn, says the Lord, because you have done this thing, and have not withheld your son, your only son— 17 blessing I will bless you, and multiplying I will multiply your descendants as the stars of the heaven and as the sand which is on the seashore; and your descendants shall possess the gate of their enemies. 18 In your seed all the nations of the earth shall be blessed, because you have obeyed My voice.”",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "A BRIEF HISTORY",
+       "big": false,
+       "b": false,
+       "sz": 16,
+       "q": false
+      },
+      {
+       "t": "ABRAHAM'S SON",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "Even now he did not murmur against God, but strengthened his soul by dwelling upon the evidences of the Lord's goodness and faithfulness. This son had been unexpectedly given; and had not He who bestowed the precious gift a right to recall His own? Then faith repeated the promise, “In Isaac shall thy seed be called”—a seed numberless as the grains of sand upon the shore. Isaac was the child of a miracle, and could not the power that gave him life restore it?",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false,
+       "pp": {
+        "refs": [
+         "151.4"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "BY FAITH ABRAHAM PART II",
+       "big": false,
+       "b": false,
+       "sz": 14,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "WHY DO YOU THINK GOD ASKED ABRAHAM TO SACRIFICE ISAAC WHO WAS THE AWAITED SON, NOT ISHMAEL THE FIRSTBORN SON?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Q1 Discussion",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "IN THIS STORY, CAN YOU STILL SAY THAT GOD IS A GOD OF LOVE?",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      }
+     ],
+     "label": "Q2 Discussion"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "If you were Isaac, what lesson would you want to get out of this situation?",
+       "big": true,
+       "b": false,
+       "sz": 62,
+       "q": true
+      }
+     ],
+     "label": "Share"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Isaac was the child of a miracle, and could not the power that gave him life restore it?",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "151.4"
+        ],
+        "ch": 13,
+        "chTitle": "The Test of Faith"
+       }
+      },
+      {
+       "t": "What are the glimpses of Jesus you see in the story?",
+       "big": true,
+       "b": false,
+       "sz": 62,
+       "q": true
+      }
+     ],
+     "label": "Brainstorm"
+    }
+   ]
+  },
+  {
+   "id": "e08-isaac",
+   "season": 2,
+   "episode": 5,
+   "title": "Isaac",
+   "arc": "The Covenant",
+   "special": false,
+   "verse": "Hebrews 11:20",
+   "ref": "Genesis 25-28",
+   "synopsis": "Barrenness, favoritism, and a blessing passed by deception — Isaac's family repeats the past, yet God's promise presses forward through Jacob.",
+   "cover": "/images/covers/e08-isaac.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "ISAAC blessed Jacob and Esau concerning things to come...",
+       "big": true,
+       "b": false,
+       "sz": 121,
+       "q": false
+      },
+      {
+       "t": "Hebrews 11:20",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Isaac",
+     "art": "/images/art/e08-isaac/s01.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "BIRTH PROBLEMS",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      },
+      {
+       "t": "Isaac was 40 when he married Rebekah. Just like Sarah his mother, Rebekah was likewise barren and they prayed to the Lord for deliverance. The Lord heard their prayer and Rebekah prayed again since she sensed something was different in her womb.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "\"And the Lord said to her:",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "“Two nations are in your womb,",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Two peoples shall be separated from your body;",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "One people shall be stronger than the other,",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And the older shall serve the younger.” Genesis 25:23",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "Backstory I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "BLESSINGS?",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": true
+      },
+      {
+       "t": "Now it came to pass, when Isaac was old and his eyes were so dim that he could not see, that he called Esau his older son and said to him, “My son.”",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "And he answered him, “Here I am.”",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "2 Then he said, “Behold now, I am old. I do not know the day of my death. 3 Now therefore, please take your weapons, your quiver and your bow, and go out to the field and hunt game for me. 4 And make me [a]savory food, such as I love, and bring it to me that I may eat, that my soul may bless you before I die.”",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "5 Now Rebekah was listening when Isaac spoke to Esau his son. And Esau went to the field to hunt game and to bring it.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Genesis 27:1-5",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Backstory II"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "FAVORITES",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      },
+      {
+       "t": "So Rebekah spoke to Jacob her son, saying, “Indeed I heard your father speak to Esau your brother...",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Now therefore, my son, obey my voice according to what I command you. 9 Go now to the flock and bring me from there two choice kids of the goats, and I will make savory food from them for your father, such as he loves...",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Perhaps my father will feel me, and I shall seem to be a deceiver to him; and I shall bring a curse on myself and not a blessing.”",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "But his mother said to him, “Let your curse be on me, my son; only obey my voice, and go, get them for me.”",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      }
+     ],
+     "label": "Backstory III"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And he came near and kissed him. And he smelled the smell of his clothing, and blessed him, and said, See, the smell of my son is as the smell of a field which Jehovah has blessed.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And may God give you of the dew of heaven, and the fatness of the earth, and plenty of grain and wine.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Let people serve you, and let nations bow down to you. Be lord over your brothers, and let your mother's sons bow down to you. Cursed be everyone that curses you, and blessed be he that blesses you.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Jacob I",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      }
+     ],
+     "art": "/images/art/e08-isaac/s05.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And his father Isaac said to him, Who are you? And he said, I am your son, your first-born, Esau.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And Isaac trembled with a great trembling, and said, Who then was the one who has hunted deer and brought to me, and I have eaten of all before you came, and have blessed him? Yea, he shall be blessed!",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And when Esau heard the voice of his father, he cried with a great and exceeding bitter cry, and said to his father, Bless me, me also, O my father!",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Esau I",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      }
+     ],
+     "art": "/images/art/e08-isaac/s06.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Esau said to his father, Have you but one blessing, my father? Bless me, me also, my father. And Esau lifted up his voice and wept.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And Isaac his father answered and said to him, Behold! Your dwelling shall be of the fatness of the earth and of the dew of heaven from above.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And by your sword you shall live, and shall serve your brother. And it shall be when you shall have the dominion, you shall break his yoke from off your neck.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Esau II",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      }
+     ],
+     "art": "/images/art/e08-isaac/s07.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Isaac called Jacob, and blessed him, and commanded him. And he said to him, You shall not take a wife of the daughters of Canaan.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Arise, go to Padan-aram, to the house of Bethuel your mother's father. And take a wife from there of the daughters of Laban your mother's brother.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And may God Almighty bless you, and make you fruitful, and multiply you, so that you may be a multitude of peoples.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And may He give you the blessing of Abraham, to you and to your seed with you, so that you may inherit the land in which you are a stranger, which God gave to Abraham.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Jacob II",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      }
+     ],
+     "art": "/images/art/e08-isaac/s08.jpg",
+     "artKind": "bg"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 1",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "Isaac and Rebekah knew what the angel told them before the twins were born. What went wrong in this family?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "Discussion",
+     "art": "/images/art/e08-isaac/s09.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 2",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "Isaac wanted to bless Esau, but blessed Jacob instead.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Why do you think Isaac did not do anything to reverse the blessing on Jacob?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "Discussion",
+     "art": "/images/art/e08-isaac/s10.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Yet the conviction flashed upon him that it was God’s providence which had defeated his purpose and brought about the very thing he had determined to prevent.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "181.1"
+        ],
+        "ch": 16,
+        "chTitle": "Jacob and Esau"
+       }
+      },
+      {
+       "t": "How do our decisions in life, affect what God has promised to us?",
+       "big": false,
+       "b": false,
+       "sz": 45,
+       "q": true
+      },
+      {
+       "t": "Reflection +",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "e09-isaac-rebekah",
+   "season": 3,
+   "episode": 1,
+   "title": "Isaac & Rebekah",
+   "arc": "Special",
+   "special": true,
+   "verse": "Genesis 24",
+   "ref": "Genesis 24",
+   "synopsis": "SPECIAL EPISODE. Abraham's servant prays for a sign at the well — and finds Rebekah. A love story guided by prayer and providence.",
+   "cover": "/images/covers/e09-isaac-rebekah.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "special episode:",
+       "big": true,
+       "b": false,
+       "sz": 78,
+       "q": false
+      },
+      {
+       "t": "Isaac and Rebekah",
+       "big": true,
+       "b": false,
+       "sz": 164,
+       "q": false
+      },
+      {
+       "t": "GENESIS CHAPTER 24",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Isaac & Rebekah"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "GENESIS CHAPTER 24",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      },
+      {
+       "t": "Abraham sent his servant Eliezar to choose a wife for his son Isaac. Abraham required his servant to make a solemn oath to him before the Lord, that he would not take a wife for Isaac of the Canaanites, but that he would go to Abraham's kindred, who believed in the true God, and select a wife for the young man. He charged him not to take Isaac to the country from which he came; for they were nearly all affected with idolatry. If he could not find a wife for Isaac who would leave her kindred and come where he was, then he should be clear of the oath which he had made.",
+       "big": false,
+       "b": false,
+       "sz": 47,
+       "q": false
+      }
+     ],
+     "label": "Backstory I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "GENESIS CHAPTER 24",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      },
+      {
+       "t": "As he entered the city where Abraham's kindred dwelt, he prayed earnestly to God to direct him in his choice of a wife for Isaac. He asked that certain evidence might be given him, that he should not err in the matter.",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      },
+      {
+       "t": "He rested by a well which was a place of the greatest gathering.",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "O LORD God of my master Abraham, I pray thee, send me good speed this day, and shew kindness unto my master Abraham.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Behold, I stand here by the well of water; and the daughters of the men of the city come out to draw water:",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And let it come to pass, that the damsel to whom I shall say, Let down thy pitcher, I pray thee, that I may drink; and she shall say,",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Drink, and I will give thy camels drink also: let the same be she that thou hast appointed for thy servant Isaac; and thereby shall I know that thou hast shewed kindness unto my master.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "The Prayer"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Hinder me not, seeing the LORD hath prospered my way; send me away that I may go to my master. And they said, We will call the damsel, and enquire at her mouth.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And they called Rebekah, and said unto her, Wilt thou go with this man? And she said, I will go.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And they sent away Rebekah their sister, and her nurse, and Abraham's servant, and his men.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "And they blessed Rebekah, and said unto her, Thou art our sister, be thou the mother of thousands of millions, and let thy seed possess the gate of those which hate them.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 1",
+       "big": true,
+       "b": false,
+       "sz": 55,
+       "q": false
+      },
+      {
+       "t": "How many times did Eliezer stop to pray, worship and bow down? Why do you think this was done so many times?",
+       "big": false,
+       "b": false,
+       "sz": 50,
+       "q": true
+      }
+     ],
+     "label": "Discussion"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 2",
+       "big": false,
+       "b": false,
+       "sz": 47,
+       "q": false
+      },
+      {
+       "t": "Do you think God was interested or involved in Isaac and Rebekah's life? How?",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": true
+      }
+     ],
+     "label": "Discussion"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "What was Isaac doing when Rebekah arrived? What does this tell you about heart preparation before commitment?",
+       "big": true,
+       "b": false,
+       "sz": 59,
+       "q": true
+      },
+      {
+       "t": "#RELATIONSHIPGOALS2021",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Reflection 1"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "What qualities do you find in Isaac, and in Rebekah that makes them as good example, either to you or to a potential partner?",
+       "big": true,
+       "b": false,
+       "sz": 59,
+       "q": true
+      },
+      {
+       "t": "#SINGOALS2021",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Reflection 2"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Genesis 24: 67",
+       "big": true,
+       "b": false,
+       "sz": 59,
+       "q": false
+      },
+      {
+       "t": "And Isaac brought her into his mother Sarah's tent, and took Rebekah, and she became his wife; and he loved her: and Isaac was comforted after his mother's death.",
+       "big": true,
+       "b": false,
+       "sz": 59,
+       "q": false
+      },
+      {
+       "t": "Hardly was the prayer uttered before the answer was given.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "172.2"
+        ],
+        "ch": 15,
+        "chTitle": "The Marriage of Isaac"
+       }
+      },
+      {
+       "t": "Why do you think it was so easy for them to love each other almost immediately?",
+       "big": true,
+       "b": false,
+       "sz": 59,
+       "q": true
+      },
+      {
+       "t": "#ROADTOHEBREWS11",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "BONUS"
+    }
+   ]
+  },
+  {
+   "id": "e10-jacob-1",
+   "season": 3,
+   "episode": 2,
+   "title": "Jacob I",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Genesis 25",
+   "ref": "Genesis 25",
+   "synopsis": "Twin brothers, two nations. Jacob treasures the birthright — Esau trades it away for a bowl of stew.",
+   "cover": "/images/covers/e10-jacob-1.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "The Two Brothers",
+       "big": true,
+       "b": false,
+       "sz": 110,
+       "q": false
+      },
+      {
+       "t": "Jacob Part I- Prologue",
+       "big": false,
+       "b": false,
+       "sz": 31,
+       "q": false
+      }
+     ],
+     "label": "Jacob I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Backstory I",
+       "big": false,
+       "b": false,
+       "sz": 39,
+       "q": false
+      },
+      {
+       "t": "Miracle Twins",
+       "big": false,
+       "b": false,
+       "sz": 26,
+       "q": false
+      },
+      {
+       "t": "And the LORD said unto her, Two nations are in thy womb, and two manner of people shall be separated from thy bowels; and the one people shall be stronger than the other people; and the elder shall serve the younger.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      },
+      {
+       "t": "And when her days to be delivered were fulfilled, behold, there were twins in her womb. And the first came out red, all over like an hairy garment; and they called his name Esau. And after that came his brother out, and his hand took hold on Esau's heel; and his name was called Jacob: and Isaac was threescore years old when she bare them.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      },
+      {
+       "t": "And the boys grew: and Esau was a cunning hunter, a man of the field; and Jacob was a plain man, dwelling in tents. And Isaac loved Esau, because he did eat of his venison: but",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      },
+      {
+       "t": "Rebekah loved Jacob.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      }
+     ],
+     "art": "/images/art/e10-jacob-1/s02.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Backstory II",
+       "big": false,
+       "b": false,
+       "sz": 39,
+       "q": false
+      },
+      {
+       "t": "The Negotiation",
+       "big": false,
+       "b": false,
+       "sz": 26,
+       "q": false
+      },
+      {
+       "t": "And Jacob sod pottage: and Esau came from the field, and he was faint: Esau said to Jacob, Feed me, I pray thee, with that same red pottage; for I am faint: therefore was his name called Edom. And Jacob said, Sell me this day thy birthright. And Esau said, Behold, I am at the point to die: and what profit shall this birthright do to me?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      },
+      {
+       "t": "And Jacob said, Swear to me this day; and he sware unto him: and he sold his birthright unto Jacob. Then Jacob gave Esau bread and pottage of lentiles; and he did eat and drink, and rose up, and went his way: thus Esau despised his birthright.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "art": "/images/art/e10-jacob-1/s03.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Birthright.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Esau and Jacob were taught to regard the birthright as a matter of great importance, for it included not only an inheritance of worldly wealth, but spiritual pre-eminence. He who received it was to be the priest of his family, and in the line of his posterity the Redeemer of the world would come.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false,
+       "pp": {
+        "refs": [
+         "177.4"
+        ],
+        "ch": 16,
+        "chTitle": "Jacob and Esau"
+       }
+      },
+      {
+       "t": "On the other hand, there were obligations resting upon the possessor of the birthright. He who should inherit its blessings must devote his life to the service of God. In marriage, in his family relations, in public life, he must consult the will of God.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false,
+       "pp": {
+        "refs": [
+         "177.4"
+        ],
+        "ch": 16,
+        "chTitle": "Jacob and Esau"
+       }
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 1",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      },
+      {
+       "t": "Compare:",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Cain and Abel",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Ishmael and Isaac",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Esau and Jacob",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "-similarities and differences",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Question 2",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "How much does Esau value the birthright? Jacob?",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": true
+      }
+     ]
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Reflection on Esau",
+       "big": true,
+       "b": false,
+       "sz": 88,
+       "q": false
+      },
+      {
+       "t": "Esau said he was about to die from hunger. In response, he willingly gave up something as sacred as his birthright for a quick meal. Are we in danger of developing the same kind of thinking somehow? In what aspect?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "on Esau",
+     "art": "/images/art/e10-jacob-1/s06.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Reflection on Jacob",
+       "big": true,
+       "b": false,
+       "sz": 88,
+       "q": false
+      },
+      {
+       "t": "We can argue that among the twins, Jacob had the appreciation for the value of the birthright.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "He who received it was to be the priest of his family, and in the line of his posterity the Redeemer of the world would come.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "177.4"
+        ],
+        "ch": 16,
+        "chTitle": "Jacob and Esau"
+       }
+      },
+      {
+       "t": "However, how can our actions, no matter how good the intention, become a stumbling block for us?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "on Jacob",
+     "art": "/images/art/e10-jacob-1/s07.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "upnext",
+     "blocks": [
+      {
+       "t": "UP NEXT...",
+       "big": true,
+       "b": false,
+       "sz": 64,
+       "q": false
+      },
+      {
+       "t": "GENESIS 28",
+       "big": false,
+       "b": false,
+       "sz": 19,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "THE JOURNEY BEGINS",
+     "art": "/images/art/e10-jacob-1/s08.jpg",
+     "artKind": "wide"
+    }
+   ]
+  },
+  {
+   "id": "e11-jacob-2",
+   "season": 3,
+   "episode": 3,
+   "title": "Jacob II — The Journey Begins",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Genesis 28",
+   "ref": "Genesis 28",
+   "synopsis": "Fleeing Esau, Jacob leaves home with nothing but a stone for a pillow — and wakes up to a ladder, a promise, and a house of God.",
+   "cover": "/images/covers/e11-jacob-2.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "The Journey Begins",
+       "big": true,
+       "b": false,
+       "sz": 110,
+       "q": false
+      },
+      {
+       "t": "In the Wilderness- from Genesis 28",
+       "big": false,
+       "b": false,
+       "sz": 28,
+       "q": false
+      }
+     ],
+     "label": "Jacob II — The Journey Begins"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Esau saw that Isaac had blessed Jacob and had sent him away to Padan-aram in order to take a wife from there, and that as he blessed him he gave him a command, saying, You shall not take a wife of the daughters of Canaan; and Jacob obeyed his father and his mother, and had gone to",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Padan-aram;",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY I",
+     "art": "/images/art/e11-jacob-2/s02.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Jacob went out from Beer-sheba, and went toward Haran. And he came on a certain place, and stayed there all night, because the sun had set. And he took of the stones of that place, and placed them at his head. And he lay down in that place to sleep. And he dreamed. And behold!",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      },
+      {
+       "t": "A ladder was set up on the earth, and the top of it reached to Heaven! And behold! The angels of God were ascending and descending on it! And behold! Jehovah stood above it, and said, I am Jehovah, the God of Abraham your father, and the God of Isaac!",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II",
+     "art": "/images/art/e11-jacob-2/s03.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "The land on which you lie I will give to you and to your seed. And your seed shall be like the dust of the earth, and you shall spread abroad to the west, and to the east, and to the north, and to the south. And in you and in your Seed shall all the families of the earth be blessed.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "And, behold, I am with you, and will keep you in every place where you go, and will bring you again into this land. For I will not leave you until I have done that which I have spoken of to you.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "QUESTION 1",
+       "big": true,
+       "b": false,
+       "sz": 92,
+       "q": false
+      },
+      {
+       "t": "Jacob went from a stay-at-home well-mannered boy to a lone adventurer overnight.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "What is the reason perhaps that God allowed Jacob to be sent away, if he was the one who received the blessing?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      },
+      {
+       "t": "Who would you rather be at this point? Jacob or Esau?",
+       "big": false,
+       "b": false,
+       "sz": 47,
+       "q": true
+      },
+      {
+       "t": "Why?",
+       "big": false,
+       "b": false,
+       "sz": 47,
+       "q": true
+      }
+     ],
+     "label": "QUESTION 2"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "God could have told Jacob about the promise before any of the conflict happened. If Jacob perhaps heard that assurance from God before the birthright exchange, maybe Isaac's family would have lived in peace. Agree? Disagree?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      },
+      {
+       "t": "Why do you think God chose this time to reveal His promise to Jacob?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "Reflection+",
+     "art": "/images/art/e11-jacob-2/s06.jpg",
+     "artKind": "wide"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "The Lord compassionately revealed just what Jacob needed—a Saviour.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "183.4"
+        ],
+        "ch": 17,
+        "chTitle": "Jacob’s Flight and Exile"
+       }
+      },
+      {
+       "t": "Jacob is recorded to have talked to God for the first time here in the wilderness, all alone, with nothing. What does this tell you about God and how He talks to us?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "Reflection+",
+     "art": "/images/art/e11-jacob-2/s07.jpg",
+     "artKind": "wide"
+    }
+   ]
+  },
+  {
+   "id": "e12-jacob-3",
+   "season": 3,
+   "episode": 4,
+   "title": "Jacob III — Jacob & Rachel",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Genesis 29",
+   "ref": "Genesis 29-30",
+   "synopsis": "Seven years of work for Rachel — and a wedding night swap that delivers Leah. Four wives, fierce rivalry, and the birth of Israel's twelve sons.",
+   "cover": "/images/covers/e12-jacob-3.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "Jacob & Rachel",
+       "big": true,
+       "b": false,
+       "sz": 88,
+       "q": false
+      },
+      {
+       "t": "And Leah, and Bilhah and Zilpah",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "FOUR WIVES AND A HUSBAND",
+       "big": true,
+       "b": false,
+       "sz": 86,
+       "q": false
+      }
+     ],
+     "label": "Jacob III — Jacob & Rachel"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "When Jacob traveled, he met a certain group of people by a well covered with a stone. He asked if they knew Laban son of Nahor. The people confirmed that they did and pointed out that Rachel his daughter was on her way with some sheep because she tended their sheep. Jacob saw Rachel so he rolled the stone away to water the sheep.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "He introduced himseld and she brought him into her father's house. Laban upon seeing Jacob ran to meet him and let him stay for a month. Laban then asked what Jacob would like for wages, and Jacob offered to serve Laban for seven years for the hand of Rachel in marriage. Laban agreed that it was better that his daughter would be married to Jacob than a stranger.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "Backstory I",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Jacob & Rachel",
+     "art": "/images/art/e12-jacob-3/s02.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "After seven years of work, Jacob asked Laban to give Rachel as a wife. Laban arranged for the marriage week, but after the first day, Jacob found out that he actually was given Leah the older daughter. Jacob was furious but Laban argued that it was a custom that the younger should not marry before the elder. So Laban offered to give Rachel in the condition that Jacob worked for another seven years.",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "“Fulfil her week, and we will give thee this also for the service which thou shalt serve with me yet seven other years. And Jacob did so, and fulfilled her week: and he gave him Rachel his daughter to wife also. And Laban gave to Rachel his daughter Bilhah his handmaid to be her maid. And he went in also unto Rachel, and he loved also Rachel more than Leah, and served with him yet seven other years. ” Genesis 29:27-30 KJV",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "Backstory II",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Jacob & Wives",
+     "art": "/images/art/e12-jacob-3/s03.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Jacob agreed.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "But the Lord saw how Leah was not loved like Rachel so Leah bore children while Rachel was barren. Rachel eventually told Jacob to have children with her maid, Bilhah. When Leah saw this, Leah also presented her maid, Zilpah. After a long time, the Lord heard Rachel and she gave birth to Joseph.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "Backstory II",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Jacob & Wives",
+     "art": "/images/art/e12-jacob-3/s04.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "After twenty years of serving Laban, Jacob told him that he wants to go home to Isaac with his wives and children. Laban was worried and would not let him go.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "By this time, Jacob who started with nothing, was now becoming more prosperous than Laban and Laban knew that he was blessed because of Jacob. While Laban was away, Jacob left with his family but Laban discovered it on the third day and pursued Jacob to force him to return.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "On the seventh day, Laban caught Jacob. However, it was surprising that Laban told Jacob that the night prior, the Lord warned Laban not to touch Jacob and so they made an oath of peace and parted ways.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Backstory III",
+       "big": false,
+       "b": false,
+       "sz": 24,
+       "q": false
+      }
+     ],
+     "label": "Home"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 1",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "Compare Jacob's own story with his wives and that of his father Isaac's.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Who had it better?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      },
+      {
+       "t": "Question 2",
+       "big": false,
+       "b": false,
+       "sz": 25,
+       "q": false
+      },
+      {
+       "t": "After everything that Jacob had to go through and the difficulties he has suffered under Laban for twenty years.",
+       "big": false,
+       "b": false,
+       "sz": 34,
+       "q": false
+      },
+      {
+       "t": "Would you still consider him to be blessed?",
+       "big": false,
+       "b": false,
+       "sz": 34,
+       "q": true
+      },
+      {
+       "t": "DISCUSSION",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Reflection+",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      },
+      {
+       "t": "Have you ever felt that you were doing something good for a long time and got nothing in return?",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": true
+      },
+      {
+       "t": "How should we handle these situations?",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": true
+      }
+     ]
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Seven years of faithful service Jacob gave for Rachel, and the years that he served “seemed unto him but a few days, for the love he had to her.”",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "189.2"
+        ],
+        "ch": 17,
+        "chTitle": "Jacob’s Flight and Exile"
+       }
+      },
+      {
+       "t": "Reflect on Leah as the unwanted wife. Can you see God's love in her life?",
+       "big": true,
+       "b": false,
+       "sz": 62,
+       "q": true
+      }
+     ],
+     "label": "bonus+"
+    }
+   ]
+  },
+  {
+   "id": "e13-jacob-4",
+   "season": 3,
+   "episode": 5,
+   "title": "Jacob IV — Conflict",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Genesis 31",
+   "ref": "Genesis 31",
+   "synopsis": "Laban's sons grow resentful and Jacob senses it is time to go — but sneaking away from his crafty kinsman brings its own conflict.",
+   "cover": "/images/covers/e13-jacob-4.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "JACOB",
+       "big": true,
+       "b": false,
+       "sz": 200,
+       "q": false
+      },
+      {
+       "t": "PART IV",
+       "big": true,
+       "b": false,
+       "sz": 200,
+       "q": false
+      },
+      {
+       "t": "Conflict",
+       "big": true,
+       "b": false,
+       "sz": 200,
+       "q": false
+      },
+      {
+       "t": "By Faith series",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      }
+     ],
+     "label": "Jacob IV — Conflict"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Jacob would have left his crafty kinsman long before but for the fear of encountering Esau. Now he felt that he was in danger from the sons of Laban, who, looking upon his wealth as their own, might endeavor to secure it by violence. He was in great perplexity and distress. But mindful of the gracious Bethel promise, he carried his case to God. In a dream his prayer was answered: “Return unto the land of thy fathers, and to thy kindred; and I will be with thee.”",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "pp": {
+        "refs": [
+         "193.2"
+        ],
+        "ch": 17,
+        "chTitle": "Jacob’s Flight and Exile"
+       }
+      }
+     ],
+     "label": "BACKSTORY I",
+     "art": "/images/art/e13-jacob-4/s02.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "God himself interposed for the protection of His servant. “It is in the power of my hand to do you hurt,” said Laban, “but the God of your father spake unto me yesternight, saying, Take thou heed that thou speak not to Jacob either good or bad.” That is, he should not force him to return, or urge him by flattering inducements. “Except the God of my father, the God of Abraham, and the fear of Isaac, had been with me,” said Jacob, “surely thou hadst sent me away now empty. God hath seen mine affliction and the labor of my hands, and rebuked thee yesternight.”",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "pp": {
+        "refs": [
+         "193.4",
+         "193.6"
+        ],
+        "ch": 17,
+        "chTitle": "Jacob’s Flight and Exile"
+       }
+      }
+     ],
+     "label": "BACKSTORY II"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Genesis 31: 14,15 says “Rachel and Leah said to Jacob: There's nothing left for us to inherit from our father. He treats us like foreigners and has even cheated us out of the bride price that should have been ours. “ CEV",
+       "big": false,
+       "b": false,
+       "sz": 38,
+       "q": false
+      },
+      {
+       "t": "KJV Rachel and Leah says, he \"sold\" us and devoured our money.",
+       "big": false,
+       "b": false,
+       "sz": 38,
+       "q": false
+      },
+      {
+       "t": "What have you observed from Laban's character and his priorities in life?",
+       "big": true,
+       "b": false,
+       "sz": 56,
+       "q": true
+      }
+     ],
+     "label": "Discussion I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Jacob went on his way, and the angels of God met him.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      },
+      {
+       "t": "Genesis 32:1",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false,
+       "ref": true
+      },
+      {
+       "t": "Again the Lord granted Jacob a token of divine care; two hosts of heavenly angels advanced with his company, as if for their protection. Yet Jacob felt that he had something to do to secure his own safety. He therefore dispatched messengers with a conciliatory greeting to Esau.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      },
+      {
+       "t": "The servants were sent to “my lord Esau.” They were to refer to their master as “thy servant Jacob.” And to remove the fear that he was returning to claim the inheritance, Jacob was careful to state in his message, “I have oxen, and asses, flocks, and menservants, and womenservants.” But no response was sent to the friendly message.",
+       "big": false,
+       "b": false,
+       "sz": 37,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY III",
+     "art": "/images/art/e13-jacob-4/s05.jpg",
+     "artKind": "accent"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "After assuring Jacob that He was going to be with him, God sent two angels to go with him and tell him that He is under God's protection. Yet Jacob sought to try and appease Esau by sending gifts and servants ahead.",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      },
+      {
+       "t": "Why do you think Jacob did this?",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": true
+      }
+     ],
+     "label": "DISCUSSION II"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Laban at first seemed to value his children by making sure they married a responsible man. But later on, his true character was revealed.",
+       "big": true,
+       "b": false,
+       "sz": 56,
+       "q": false
+      },
+      {
+       "t": "How do you give value to a person?",
+       "big": true,
+       "b": false,
+       "sz": 65,
+       "q": true
+      }
+     ],
+     "label": "REFLECTION 1",
+     "art": "/images/art/e13-jacob-4/s07.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Even with a vision and two angels beside him, Jacob was still afraid.",
+       "big": false,
+       "b": false,
+       "sz": 46,
+       "q": false
+      },
+      {
+       "t": "But mindful of the gracious Bethel promise, he carried his case to God, and sought direction from him.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "193.2"
+        ],
+        "ch": 17,
+        "chTitle": "Jacob’s Flight and Exile"
+       }
+      },
+      {
+       "t": "Is it possible to be seeing miracles before our eyes and not believe? How?",
+       "big": false,
+       "b": false,
+       "sz": 54,
+       "q": true
+      }
+     ],
+     "label": "REFLECTION 2",
+     "art": "/images/art/e13-jacob-4/s08.jpg",
+     "artKind": "strip"
+    }
+   ]
+  },
+  {
+   "id": "e14-jacob-5",
+   "season": 3,
+   "episode": 6,
+   "title": "Jacob V — The Confrontation",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Genesis 32",
+   "ref": "Genesis 32",
+   "synopsis": "Alone at night by the Jabbok, Jacob wrestles a mysterious Man until dawn — and walks away with a limp and a new name: Israel.",
+   "cover": "/images/covers/e14-jacob-5.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "The",
+       "big": true,
+       "b": false,
+       "sz": 163,
+       "q": false
+      },
+      {
+       "t": "Confrontation",
+       "big": true,
+       "b": false,
+       "sz": 163,
+       "q": false
+      },
+      {
+       "t": "BY FAITH SERIES",
+       "big": false,
+       "b": false,
+       "sz": 18,
+       "q": false
+      },
+      {
+       "t": "THE FIGHT OF FAITH",
+       "big": false,
+       "b": false,
+       "sz": 18,
+       "q": false
+      },
+      {
+       "t": "01",
+       "big": false,
+       "b": false,
+       "sz": 18,
+       "q": false
+      },
+      {
+       "t": "JACOB",
+       "big": true,
+       "b": false,
+       "sz": 115,
+       "q": false
+      },
+      {
+       "t": "PART V",
+       "big": true,
+       "b": false,
+       "sz": 115,
+       "q": false
+      }
+     ],
+     "label": "Jacob V — The Confrontation",
+     "art": "/images/art/e14-jacob-5/s01.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Jacob said, O God of my father Abraham, and God of my father Isaac, O Jehovah, who saidst unto me, Return unto thy country, and to thy kindred, and I will do thee good: I am not worthy of the least of all the lovingkindnesses, and of all the truth, which thou hast showed unto thy servant; for with my staff I passed over this Jordan; and now I am become two companies. Deliver me, I pray thee, from the hand of my brother, from the hand of Esau: for I fear him, lest he come and smite me, the mother with the children. Genesis 32:9-11",
+       "big": false,
+       "b": false,
+       "sz": 39,
+       "q": false
+      },
+      {
+       "t": "Jacob decided to spend the night in prayer, alone with God. God could soften the heart of Esau. In Him was the patriarch's only hope.",
+       "big": false,
+       "b": false,
+       "sz": 39,
+       "q": false
+      }
+     ],
+     "label": "Backstory I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And he rose up that night, and took his two wives, and his two handmaids, and his eleven children,.. And he took them, and sent them over the stream, and sent over that which he had. And Jacob was left alone; and there wrestled a man with him until the breaking of the day. And when he saw that he prevailed not against him, he touched the hollow of his thigh; and the hollow of Jacob's thigh was strained, as he wrestled with him.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "And he said, Let me go, for the day breaketh. And he said, I will not let thee go, except thou bless me. And he said unto him, What is thy name? And he said, Jacob. And he said, Thy name shall be called no more Jacob, but Israel: for thou hast striven with God and with men, and hast prevailed. And Jacob asked him, and said, Tell me, I pray thee, thy name. And he said, Wherefore is it that thou dost ask after my name? And he blessed him there. And Jacob called the name of the place Peniel: for, said he, I have seen God face to face, and my life is preserved.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      }
+     ],
+     "label": "Backstory II"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "08",
+       "big": false,
+       "b": false,
+       "sz": 18,
+       "q": false
+      },
+      {
+       "t": "Question",
+       "big": true,
+       "b": false,
+       "sz": 106,
+       "q": false
+      },
+      {
+       "t": "Jacob wrestled with Jesus. He broke his hip and he was losing the fight but he did not let Him go until He blessed him.",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      },
+      {
+       "t": "What do you think is Jacob's real struggle?",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": true
+      }
+     ],
+     "label": "Discussion",
+     "art": "/images/art/e14-jacob-5/s04.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "09",
+       "big": false,
+       "b": false,
+       "sz": 18,
+       "q": false
+      },
+      {
+       "t": "Now Jacob lifted his eyes and looked, and there, Esau was coming, and with him were four hundred men. So he divided the children among Leah, Rachel, and the two maidservants.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "And he put the maidservants and their children in front, Leah and her children behind, and Rachel and Joseph last.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      },
+      {
+       "t": "Then he crossed over before them and bowed himself to the ground seven times, until he came near to his brother. But Esau ran to meet him, and embraced him, and fell on his neck and kissed him, and they wept.",
+       "big": false,
+       "b": false,
+       "sz": 35,
+       "q": false
+      }
+     ],
+     "label": "Backstory III",
+     "art": "/images/art/e14-jacob-5/s05.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "09",
+       "big": false,
+       "b": false,
+       "sz": 18,
+       "q": false
+      },
+      {
+       "t": "And he lifted his eyes and saw the women and children, and said, “Who are these with you?”So he said, “The children whom God has graciously given your servant.”",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": true
+      },
+      {
+       "t": "Then the maidservants came near, they and their children, and bowed down. And Leah also came near with her children, and they bowed down. Afterward Joseph and Rachel came near, and they bowed down.",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      },
+      {
+       "t": "Then Esau said, “What do you mean by all this company which I met?”And he said, “These are to find favor in the sight of my lord.” But Esau said, “I have enough, my brother; keep what you have for yourself.”",
+       "big": false,
+       "b": false,
+       "sz": 32,
+       "q": false
+      }
+     ],
+     "label": "Backstory IV",
+     "art": "/images/art/e14-jacob-5/s06.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question",
+       "big": true,
+       "b": false,
+       "sz": 106,
+       "q": false
+      },
+      {
+       "t": "After 20 years, the awaited confrontation became an unexpected reunion. What can you say about how God has worked in Esau and Jacob's life?",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": true
+      }
+     ],
+     "label": "Discussion",
+     "art": "/images/art/e14-jacob-5/s07.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "Choose",
+       "big": true,
+       "b": false,
+       "sz": 106,
+       "q": false
+      },
+      {
+       "t": "In both stories, expound on what you have learned in relation to any of the ff:",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      },
+      {
+       "t": "Forgiveness, submission, love.",
+       "big": false,
+       "b": false,
+       "sz": 48,
+       "q": false
+      },
+      {
+       "t": "Through humiliation, repentance, and self-surrender, this sinful, erring mortal prevailed with the Majesty of heaven.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "197.1"
+        ],
+        "ch": 18,
+        "chTitle": "The Night of Wrestling"
+       }
+      }
+     ],
+     "label": "Reflection",
+     "art": "/images/art/e14-jacob-5/s08.jpg",
+     "artKind": "strip"
+    }
+   ]
+  },
+  {
+   "id": "e15-jacob-6",
+   "season": 3,
+   "episode": 7,
+   "title": "Jacob VI — Journey's End",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Genesis 35",
+   "ref": "Genesis 33-35",
+   "synopsis": "Back to Bethel: putting away strange gods, losing Rachel, and the long-awaited reunion with Esau — twenty years in the making.",
+   "cover": "/images/covers/e15-jacob-6.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "JACOB",
+       "big": true,
+       "b": false,
+       "sz": 140,
+       "q": false
+      },
+      {
+       "t": "PART VI",
+       "big": true,
+       "b": false,
+       "sz": 140,
+       "q": false
+      },
+      {
+       "t": "At Journey's End",
+       "big": true,
+       "b": false,
+       "sz": 164,
+       "q": false
+      },
+      {
+       "t": "By Faith series",
+       "big": false,
+       "b": false,
+       "sz": 30,
+       "q": false
+      }
+     ],
+     "label": "Jacob VI — Journey's End",
+     "art": "/images/art/e15-jacob-6/s01.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Then Jacob said unto his household, and to all that were with him, Put away the strange gods that are among you, and be clean, and change your garments: And let us arise, and go up to Bethel; and I will make there an altar unto God, who answered me in the day of my distress, and was with me in the way which I went.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "And they gave unto Jacob all the strange gods which were in their hand, and all their earrings which were in their ears; and Jacob hid them under the oak which was by Shechem.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "Genesis 35: 1-4",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "Backstory I"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Rachel went into labor with Benjamin and died at childbirth. Rachel called him Benoni or son of my sorrow, but Jacob called him",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "Benjamin, son of the right hand. Rachel was then buried in what eventually was called Bethlehem and moved on into Hebron. There he finally met Isaac his father. Isaac died at the age of 180 years and Jacob and Esau buried their father Isaac.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "Jacob and Esau met at the deathbed of their father. Once the elder brother had looked forward to this event as an opportunity for revenge, but his feelings had since greatly changed.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false,
+       "pp": {
+        "refs": [
+         "207.2"
+        ],
+        "ch": 19,
+        "chTitle": "The Return to Canaan"
+       }
+      }
+     ],
+     "label": "Backstory II",
+     "art": "/images/art/e15-jacob-6/s03.jpg",
+     "artKind": "accent"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "And Jacob, well content with the spiritual blessings of the birthright, resigned to the elder brother the inheritance of their father's wealth—the only inheritance that Esau sought or valued.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "pp": {
+        "refs": [
+         "207.2"
+        ],
+        "ch": 19,
+        "chTitle": "The Return to Canaan"
+       }
+      },
+      {
+       "t": "They were no longer estranged by jealousy or hatred, yet they parted, Esau removing to Mount Seir. God, who is rich in blessing, had granted to Jacob worldly wealth, in addition to the higher good that he had sought. Since the brothers differed so greatly in regard to religious faith, it was better for them to dwell apart.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false,
+       "pp": {
+        "refs": [
+         "207.2"
+        ],
+        "ch": 19,
+        "chTitle": "The Return to Canaan"
+       }
+      }
+     ],
+     "label": "Backstory III",
+     "art": "/images/art/e15-jacob-6/s04.jpg",
+     "artKind": "accent"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 1. In renewing his covenant, Jacob required his entire household to surrender the gods that they have with them.",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": false
+      },
+      {
+       "t": "Could we also be \"following\" God and have little \"gods\" with us that we need to leave behind?",
+       "big": false,
+       "b": false,
+       "sz": 41,
+       "q": true
+      }
+     ],
+     "label": "DiscussionxReflection"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Question 2. Compare the first parting scene between Jacob and Esau with the final parting scene. Esau got what he wants, and Jacob got what he also wanted.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "What have you learned from the story of the two brothers?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "DiscussionxReflection"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Reflect.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Jacob lost his wife, never saw her mother again, and had a lot of reasons to be negative. Yet he named his son as a symbol of God's promise.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "Thus the patriarch’s prayer at Bethel, that God would bring him again in peace to his own land, had been granted.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "204.2"
+        ],
+        "ch": 19,
+        "chTitle": "The Return to Canaan"
+       }
+      },
+      {
+       "t": "How can we trust God in the same way?",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": true
+      }
+     ],
+     "label": "DiscussionxReflection",
+     "art": "/images/art/e15-jacob-6/s07.jpg",
+     "artKind": "accent"
+    }
+   ]
+  },
+  {
+   "id": "e16-jacob-7",
+   "season": 3,
+   "episode": 8,
+   "title": "Jacob VII — The Promise Continues",
+   "arc": "The Promise",
+   "special": false,
+   "verse": "Hebrews 11:21",
+   "ref": "Genesis 48-49",
+   "synopsis": "Old and dying, Jacob blesses Joseph's sons by faith — and the promise presses on toward Judah and beyond.",
+   "cover": "/images/covers/e16-jacob-7.jpg",
+   "scenes": [
+    {
+     "kind": "title",
+     "blocks": [
+      {
+       "t": "JACOB PART VII",
+       "big": true,
+       "b": false,
+       "sz": 120,
+       "q": false
+      },
+      {
+       "t": "The Promise Continued",
+       "big": true,
+       "b": false,
+       "sz": 200,
+       "q": false
+      },
+      {
+       "t": "By faith Jacob, when he was a dying, blessed both the sons of Joseph; and worshipped, leaning upon the top of his staff. Hebrews 11: 21",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      }
+     ],
+     "label": "Jacob VII — The Promise Continues"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "The sons of Leah; Reuben, Jacob's firstborn, and Simeon, and Levi, and Judah, and Issachar, and Zebulun:",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "The sons of Rachel; Joseph, and Benjamin:",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "And the sons of Bilhah, Rachel's handmaid; Dan, and Naphtali:",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "And the sons of Zilpah, Leah's handmaid; Gad, and Asher:",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "these are the sons of Jacob, which were born to him in Padanaram.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY I",
+     "art": "/images/art/e16-jacob-7/s02.jpg",
+     "artKind": "accent"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "BACKSTORY II \"Now Israel loved Joseph more than all his children, because he was the son of his old age: and he made him a coat of many colors. And when his brethren saw that their father loved him more than all his brethren, they hated him, and could not speak peaceably unto him.\" Genesis 37:3,4",
+       "big": true,
+       "b": false,
+       "sz": 70,
+       "q": false
+      },
+      {
+       "t": "He was different from his brothers in that he listened to his father and loved the Lord. But the contrast in character only brought jealousy among his brothers. They thought that the tunic was a sign that Jacob chose to pass the birthright to him instead of the elder sons.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY II"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "For months, the elder brothers would bring the flocks to far away places to graze. Jacob became worried and sent Joseph to check on them all alone. Sending him alone at 17 years of age, Joseph happily obeyed his father and putting his colorful tunic on, he left. And that was the last Jacob would see of his beloved son.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "After a few days, his elder sons came rushing to him with a torn cloth wet with blood. They asked him if it was Joseph's for they feared he was dead. Jacob recognized it in horror and could only blame himself over and over again. From then on, Jacob was never the same.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      }
+     ],
+     "label": "BACKSTORY III"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "Years passed and famine struck Canaan. Jacob sends his sons to Egypt to buy food. Benjamin, the youngest, stays behind. But when the sons got back only 9 return. The Governor suspected them as spies. Simeon was held in prison and now the Governor of Egypt is demanding that they bring Benjamin as proof of their claim that they were shepherds with a young brother left behind with their aged father. Jacob would not agree.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      },
+      {
+       "t": "The oldest, Reuben, promised to bring him back and offered his two sons in exchange of death if Benjamin cannot return. Finally, Judah offered himself and finding the famine getting worse, Jacob had no choice. He sent Benjamin away.",
+       "big": false,
+       "b": false,
+       "sz": 42,
+       "q": false
+      }
+     ],
+     "label": "BACK STORY IV"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "In the distant, a caravan was approaching. The entire household was anxious. The sons of Jacob were approaching and all 11 were present. Moreover, the caravan was very long, and the wagons and animals were very numerous. The sons ran over to him with excitement. Joseph is alive! He is the Governor of Egypt.",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      },
+      {
+       "t": "Jacob could not believe his ears. But the presence of Benjamin and the extra goods were before him. As a matter of proof, the 10 brothers confessed before him what really happened to Joseph. Joseph was not dead. His son was alive. Joseph was waiting for him in Egypt. In prayer, Jacob sought after the Lord.",
+       "big": false,
+       "b": false,
+       "sz": 40,
+       "q": false
+      }
+     ],
+     "label": "BACK STORY V"
+    },
+    {
+     "kind": "story",
+     "blocks": [
+      {
+       "t": "BACK STORY VI \"And Israel said, It is enough; Joseph my son is yet alive: I will go and see him before I die. \" Genesis 45: 28 “",
+       "big": true,
+       "b": false,
+       "sz": 69,
+       "q": false
+      },
+      {
+       "t": "And God spake unto Israel in the visions of the night, and said, Jacob, Jacob. And he said, Here am I.",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "And he said, I am God, the God of thy father: fear not to go down into Egypt; for I will there make of thee a great nation: I will go down with thee into Egypt; and I will also surely bring thee up again: and Joseph shall put his hand upon thine eyes.”",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false
+      },
+      {
+       "t": "Genesis 46:2-4",
+       "big": false,
+       "b": false,
+       "sz": 36,
+       "q": false,
+       "ref": true
+      }
+     ],
+     "label": "BACK STORY VI"
+    },
+    {
+     "kind": "discussion",
+     "blocks": [
+      {
+       "t": "Jacob left home at an early age, but they were still not a nation and now he is leaving Canaan once again, unconquered.",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": false
+      },
+      {
+       "t": "If God promised blessings for Jacob over and over again, why does it seem that he cannot find peace even near the end of his life?",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": true
+      },
+      {
+       "t": "How is this actually benefiting Jacob if at all?",
+       "big": false,
+       "b": false,
+       "sz": 33,
+       "q": true
+      }
+     ],
+     "label": "DISCUSSION",
+     "art": "/images/art/e16-jacob-7/s08.jpg",
+     "artKind": "strip"
+    },
+    {
+     "kind": "reflection",
+     "blocks": [
+      {
+       "t": "He had forgiven them all, and he loved them to the last.",
+       "hero": true,
+       "pp": {
+        "refs": [
+         "237.11"
+        ],
+        "ch": 21,
+        "chTitle": "Joseph and his Brothers"
+       }
+      },
+      {
+       "t": "What does Jacob's life tell you about your own journey with God?",
+       "big": true,
+       "b": false,
+       "sz": 60,
+       "q": true
+      }
+     ],
+     "label": "Reflection",
+     "art": "/images/art/e16-jacob-7/s09.jpg",
+     "artKind": "strip"
+    }
+   ]
+  }
+ ],
+ "comingSoon": {
+  "title": "Moses I",
+  "cover": "/images/covers/coming-soon-moses.jpg",
+  "note": "Season 2 · The Exodus — coming soon"
+ }
+}
